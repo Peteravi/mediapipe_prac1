@@ -7,6 +7,8 @@ import mediapipe as mp
 from datetime import datetime
 import argparse
 
+import utils.transport
+import utils.session
 # Lista de categorías válidas
 CATEGORIAS_VALIDAS = [
     #  LETRAS COMPLETAS A-Z 
